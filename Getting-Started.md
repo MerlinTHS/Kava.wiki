@@ -1,54 +1,15 @@
 ## Installation
 
-Make sure Maven Central is set as a repository.
+The easiest way getting started is by using the [Gradle Plugin](https://plugins.gradle.org/plugin/io.github.merlinths.kava).
+Apply it to your project and it will include all the necessary dependencies for the type of project you're working with.
+If you want to setup all of that manually - please refer to the [Manual Setup](https://github.com/MerlinTHS/Kava/wiki/Manual-Setup) section.
 
+Simply apply it in your *build.gradle.kts*.
 ```kotlin
-repositories {
-    mavenCentral()
+plugins {
+  id("io.github.merlinths.kava") version "1.0.0"
 }
 ```
-
-Add the core dependency. Refer to [MavenRepository](https://mvnrepository.com/search?q=io.github.merlinths) for the latest versions.
-
-```kotlin
-dependencies {
-    implementation("io.github.merlinths:kava-core:1.0.0")   
-}
-```
-
-Kava uses [Context Receivers](https://github.com/Kotlin/KEEP/blob/master/proposals/context-receivers.md),
-a feature introduced in [Kotlin 1.6.20](https://kotlinlang.org/docs/whatsnew1620.html),
-which is currently JVM-only. Since it's still experimental you
-have to add ```-Xcontext-receivers``` as an additional compiler
-argument.
-
-For single-platform (JVM) projects.
-
-```kotlin
-tasks.withType<KotlinCompile> {
-    kotlinOptions {
-        freeCompilerArgs = listOf("-Xcontext-receivers")
-    }
-}
-```
-
-For a multi-platform projects.
-
-```kotlin
-kotlin {
-    jvm {
-        compilations.all {
-            kotlinOptions {
-                freeCompilerArgs = listOf("-Xcontext-receivers")
-            }
-        }
-    }
-}
-```
-
-There are two templates to get started a bit faster.
-One for [single-platform JVM]()
-and one for [multi-platform]() projects.
 
 ## Hello World!
 
@@ -64,27 +25,21 @@ a scope for validation.
 ```kotlin
 import com.github.merlinths.io.validator.*
 
-fun main() {
-    validate {
-        val name by getName()
+fun main() = kava {
+  val name by mayGetName()
 
-        println("Hello $name!")
-    } onSuccess {
-        println("Success is all around us!")
-    } onFailure {
-        println("Operation failed!")
-    }
+  println("Hello $name!")
 }
 
-fun getName(): String? =
-    nullable { "Kava" }
+fun mayGetName(): String? =
+    nullable { "World" }
 ```
 
 The code inside ```validate``` runs in the context of a ```ValidationScope```.
-This scope allows you to use **delegated validations**. Each of the validations
-either returns a validated instance of its type or fails, which results
+This scope allows you to use [Delegated Validations](https://github.com/MerlinTHS/Kava/wiki/Delegated-Validations).
+Each of the validations either returns a validated instance of its type or fails, which results
 in the end of the ```ValidationScope```. In the example above, the scope
-would have been left, if ```getName``` had returned ```null```. 
-<br />
+would have been left, if ```getName``` had returned ```null```.
+
 >To achieve this stop of execution, a ```ValidationException``` is thrown.
 So be careful when catching exceptions inside a ```ValidationScope```.
