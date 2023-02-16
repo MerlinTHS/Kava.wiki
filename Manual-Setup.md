@@ -131,5 +131,5 @@ dependencies {
 <h1 align="center">Templates</h1>
 
 There are two templates to get started a bit easier.
-One for [single-platform JVM]()
+One for [single-platform JVM](https://github.com/MerlinTHS/SinglePlatformTemplate)
 and one for [multi-platform]() projects.
