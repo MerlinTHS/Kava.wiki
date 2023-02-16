@@ -1,3 +1,57 @@
+## Installation
+
+Make sure Maven Central is set as a repository.
+
+```kotlin
+repositories {
+    mavenCentral()
+}
+```
+
+Add the core dependency. Refer to [MavenRepository](https://mvnrepository.com/search?q=io.github.merlinths) for the latest versions.
+
+```kotlin
+dependencies {
+    implementation("io.github.merlinths:kava-core:1.0.0")   
+}
+```
+
+Kava uses [Context Receivers](https://github.com/Kotlin/KEEP/blob/master/proposals/context-receivers.md),
+a feature introduced in [Kotlin 1.6.20](https://kotlinlang.org/docs/whatsnew1620.html),
+which is currently JVM-only. Since it's still experimental you
+have to add ```-Xcontext-receivers``` as an additional compiler
+argument.
+
+For single-platform (JVM) projects.
+
+```kotlin
+tasks.withType<KotlinCompile> {
+    kotlinOptions {
+        freeCompilerArgs = listOf("-Xcontext-receivers")
+    }
+}
+```
+
+For a multi-platform projects.
+
+```kotlin
+kotlin {
+    jvm {
+        compilations.all {
+            kotlinOptions {
+                freeCompilerArgs = listOf("-Xcontext-receivers")
+            }
+        }
+    }
+}
+```
+
+There are two templates to get started a bit faster.
+One for [single-platform JVM]()
+and one for [multi-platform]() projects.
+
+## Hello World!
+
 *Kava* comes with a few top-level functions which provide
 a scope for validation.
 - ```nullable<Type>``` Returns ```Type``` or ```null```
