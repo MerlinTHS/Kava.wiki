@@ -35,7 +35,7 @@ fun mayGetName(): String? =
     nullable { "World" }
 ```
 
-The code inside ```validate``` runs in the context of a ```ValidationScope```.
+The code inside ```kava``` runs in the context of a ```ValidationScope```.
 This scope allows you to use [Validated Delegations](https://github.com/MerlinTHS/Kava/wiki/Validated-Delegations).
 Each of the validations either returns a validated instance of its type or fails, which results
 in the end of the ```ValidationScope```. In the example above, the scope
