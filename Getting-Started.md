@@ -31,7 +31,7 @@ fun main() = kava {
   println("Hello $name!")
 }
 
-fun mayGetName(): String? =
+fun mayGetName() =
     nullable { "World" }
 ```
 
