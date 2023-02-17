@@ -13,7 +13,7 @@
 [core]: https://github.com/MerlinTHS/Kava/wiki/Core
 [core-setup]: https://github.com/MerlinTHS/Kava/wiki/Core-Setup
 [preconditions]: https://github.com/MerlinTHS/Kava/wiki/Preconditions
-[validated-delegations]: https://github.com/MerlinTHS/Kava/wiki/Validated-Delegations
+[validated-delegations]: https://github.com/MerlinTHS/Kava/wiki/Validation-by-Delegation
 [annotation-processor]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor
 [vanilla]: https://github.com/MerlinTHS/Kava/wiki/Vanilla
 [macchiato]: https://github.com/MerlinTHS/Kava/wiki/Macchiato
