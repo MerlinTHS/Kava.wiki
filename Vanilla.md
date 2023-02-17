@@ -1,6 +1,6 @@
 _Vanilla_ is the first compiler-plugin assisted flavor of _Kava_.
 
-Functions annoated with ```@Kava``` will be transformed by the plugin, to run inside a ```ValidationContext```. That's why you can use all the _Kava_ stuff inside, without wrapping it into a scope builder like ```optional```.
+Functions annoated with ```@Kava``` will be transformed by the plugin, to run inside a ```ValidationScope```. That's why you can use all the _Kava_ stuff inside, without wrapping it into a scope builder like ```optional```.
 
 ```kotlin
 @Kava
@@ -15,8 +15,8 @@ fun parseName(greeting: Name): String {
 }
 ```
 
-When calling it from inside a ```ValidationContext``` validation is done automatically.
-There's no need to use [Validation by Delegation]() or the [Snowflake Extension]().
+When calling it from inside a ```ValidationScope``` validation is done automatically.
+There's no need to use [Validation by Delegation](https://github.com/MerlinTHS/Kava/wiki/Validated-Delegations) or the [Snowflake Extension](https://github.com/MerlinTHS/Kava/wiki/Snowflake).
 
 ```kotlin
 fun main() = kava {
@@ -26,7 +26,7 @@ fun main() = kava {
 }
 ```
 
-To call it from outside a ```ValidationContext```, wrap it into the scope builder of the type you're interested in.
+To call it from outside a ```ValidationScope```, wrap it into the scope builder of the type you're interested in.
 For example a ```java.util.Optional```.
 
 ```kotlin
