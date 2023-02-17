@@ -11,6 +11,7 @@
   * [Vanilla][vanilla]
   * [Macchiato][macchiato]
 * [Versioning][versioning]
+* [Supported Platforms][supported-platforms]
 
 [introduction]: https://github.com/MerlinTHS/Kava/wiki/Introduction
 [getting-started]: https://github.com/MerlinTHS/Kava/wiki/Getting-Started
@@ -25,3 +26,4 @@
 [vanilla]: https://github.com/MerlinTHS/Kava/wiki/Vanilla
 [macchiato]: https://github.com/MerlinTHS/Kava/wiki/Macchiato
 [versioning]: https://github.com/MerlinTHS/Kava/wiki/Versioning
+[supported-platforms]: https://github.com/MerlinTHS/Kava/wiki/Supported-Platforms
