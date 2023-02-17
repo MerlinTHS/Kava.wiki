@@ -7,8 +7,9 @@
   * [Snowflake][snowflake]
 * [Annotation Processor][annotation-processor]
   * [Setup][annotation-processor-setup]
-* [Vanilla][vanilla]
-* [Macchiato][macchiato]
+* [Compiler Plugin][compiler-plugin]
+  * [Vanilla][vanilla]
+  * [Macchiato][macchiato]
 * [Versioning][versioning]
 
 [introduction]: https://github.com/MerlinTHS/Kava/wiki/Introduction
@@ -20,6 +21,7 @@
 [snowflake]: https://github.com/MerlinTHS/Kava/wiki/Snowflake
 [annotation-processor]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor
 [annotation-processor-setup]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor-Setup
+[compiler-plugin]: https://github.com/MerlinTHS/Kava/wiki/Compiler-Plugin
 [vanilla]: https://github.com/MerlinTHS/Kava/wiki/Vanilla
 [macchiato]: https://github.com/MerlinTHS/Kava/wiki/Macchiato
 [versioning]: https://github.com/MerlinTHS/Kava/wiki/Versioning
