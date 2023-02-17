@@ -1,3 +1,9 @@
+<details>
+<a href="https://github.com/MerlinTHS/Kava/wiki/Getting-Started">Test</a>
+[Hello][getting-started]
+</details>
+
+
 * [Getting Started][getting-started]
 * [Core][core]
   - [Precondtions][preconditions]
