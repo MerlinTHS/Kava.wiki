@@ -1,1 +1,1 @@
-f
+Welcome to the _Kava_ Wiki!
