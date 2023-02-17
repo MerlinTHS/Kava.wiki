@@ -1,5 +1,3 @@
-## Installation
-
 The easiest way getting started is by using the [Gradle Plugin](https://plugins.gradle.org/plugin/io.github.merlinths.kava).
 Apply it to your project and it will include all the necessary dependencies for the type of project you're working with.
 If you want to setup all of that manually - please refer to the [Manual Setup](https://github.com/MerlinTHS/Kava/wiki/Manual-Setup) section.
