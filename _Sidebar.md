@@ -25,5 +25,5 @@
 [compiler-plugin]: https://github.com/MerlinTHS/Kava/wiki/Compiler-Plugin
 [vanilla]: https://github.com/MerlinTHS/Kava/wiki/Vanilla
 [macchiato]: https://github.com/MerlinTHS/Kava/wiki/Macchiato
-[versioning]: https://github.com/MerlinTHS/Kava/wiki/Versions
+[versions]: https://github.com/MerlinTHS/Kava/wiki/Versions
 [supported-platforms]: https://github.com/MerlinTHS/Kava/wiki/Supported-Platforms
