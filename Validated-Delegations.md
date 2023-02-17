@@ -3,8 +3,7 @@ Each of the them either returns a valid instance of its type or fails, which res
 Because they're in the same package, you don't need to import them separately.
 
 ```kotlin
-import io.mths.kava.validator.extensions.getValue
-import java.util.Optional
+import io.mths.kava.validator.extensions.*
 
 data class Person(
     val name: String,
@@ -17,10 +16,9 @@ fun main() = kava {
     println("${person.name} is ${person.age} years old!")
 }
 
-fun getPerson(): Optional<Person> =
-    optional {
-        Person(name = "Peter", age = 42)
-    }
+fun getPerson() = optional {
+  Person(name = "Peter", age = 42)
+}
 ```
 
 You can add your own validated delegations by creating a custom validator and annotate it with ```@GenerateExtensions```.
