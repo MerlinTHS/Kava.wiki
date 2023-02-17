@@ -1,0 +1,1 @@
+The snowflake extension will be removed in the next few versions!
