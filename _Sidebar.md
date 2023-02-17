@@ -10,8 +10,8 @@
 * [Compiler Plugin][compiler-plugin]
   * [Vanilla][vanilla]
   * [Macchiato][macchiato]
-* [Versioning][versioning]
 * [Supported Platforms][supported-platforms]
+* [Versioning][versioning]
 
 [introduction]: https://github.com/MerlinTHS/Kava/wiki/Introduction
 [getting-started]: https://github.com/MerlinTHS/Kava/wiki/Getting-Started
