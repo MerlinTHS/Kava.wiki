@@ -4,6 +4,7 @@
   * [Setup][core-setup]
   * [Precondtions][preconditions]
   * [Validation by Delegation][validated-delegations]
+  * [Snowflake][snowflake]
 * [Annotation Processor][annotation-processor]
   * [Setup][annotation-processor-setup]
 * [Vanilla][vanilla]
@@ -16,6 +17,7 @@
 [core-setup]: https://github.com/MerlinTHS/Kava/wiki/Core-Setup
 [preconditions]: https://github.com/MerlinTHS/Kava/wiki/Preconditions
 [validated-delegations]: https://github.com/MerlinTHS/Kava/wiki/Validation-by-Delegation
+[snowflake]: https://github.com/MerlinTHS/Kava/wiki/Snowflake
 [annotation-processor]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor
 [annotation-processor-setup]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor-Setup
 [vanilla]: https://github.com/MerlinTHS/Kava/wiki/Vanilla
