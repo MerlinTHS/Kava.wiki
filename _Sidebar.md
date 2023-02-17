@@ -5,6 +5,7 @@
   * [Precondtions][preconditions]
   * [Validation by Delegation][validated-delegations]
 * [Annotation Processor][annotation-processor]
+  * [Setup][annotation-processor-setup]
 * [Vanilla][vanilla]
 * [Macchiato][macchiato]
 * [Versioning][versioning]
@@ -16,6 +17,7 @@
 [preconditions]: https://github.com/MerlinTHS/Kava/wiki/Preconditions
 [validated-delegations]: https://github.com/MerlinTHS/Kava/wiki/Validation-by-Delegation
 [annotation-processor]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor
+[annotation-processor-setup]: https://github.com/MerlinTHS/Kava/wiki/Annotation-Processor-Setup
 [vanilla]: https://github.com/MerlinTHS/Kava/wiki/Vanilla
 [macchiato]: https://github.com/MerlinTHS/Kava/wiki/Macchiato
 [versioning]: https://github.com/MerlinTHS/Kava/wiki/Versioning
