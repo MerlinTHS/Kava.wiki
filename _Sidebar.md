@@ -1,9 +1,6 @@
 * [Introduction][introduction]
 * [Getting Started][getting-started]
 * [Core][core]
-  * [Manual Setup][manual-setup]
-  * [Precondtions][preconditions]
-  * [Validation by Delegation][validated-delegations]
 * [Vanilla][vanilla]
 * [Macchiato][macchiato]
 
